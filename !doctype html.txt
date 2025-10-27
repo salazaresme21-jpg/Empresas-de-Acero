@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estructuras de Acero — CDMX</title>
+  <meta name="description" content="Estructuras de Acero en CDMX. Construcción, remodelación y adecuaciones con atención profesional. Cotiza por WhatsApp o llámanos." />
+  <meta name="theme-color" content="#b91c1c" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --max: 1100px; --brand:#b91c1c; --brand-50:#fee2e2; --ink:#0f172a; --muted:#334155; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: var(--ink); background: #fff; }
+    header { background: radial-gradient(1200px 500px at 10% -10%, #ef44441a, transparent), radial-gradient(1200px 500px at 110% 10%, #b91c1c1a, transparent), #fff; border-bottom: 1px solid #e2e8f0; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 24px; }
+    .hero { display: grid; gap: 16px; padding: 42px 0; text-align:center; }
+    .brand-row{ display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; }
+    @media (min-width: 720px){ .brand-row{ gap:18px; } }
+    
+    .badge { display:inline-block; padding:6px 10px; background:var(--brand-50); color:var(--brand); border-radius:999px; font-weight:700; font-size:14px; margin: 0 auto; }
+    .logo { width: min(260px, 60vw); height: auto; margin: 4px auto 6px; display:block; border-radius: 12px; box-shadow: 0 10px 30px #00000010; }
+    h1.name { font-family: 'Playfair Display', serif; font-weight: 800; font-size: clamp(34px, 5vw, 56px); margin: 0; letter-spacing: -0.02em; color: var(--ink); }
+    .lead { font-size: clamp(16px, 2.3vw, 20px); margin: 0; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content:center; margin-top: 16px; }
+    .btn { appearance: none; border: 1px solid #0000; cursor: pointer; font-weight: 800; padding: 12px 18px; border-radius: 12px; transition: transform .05s ease, box-shadow .2s ease, background .2s; text-decoration: none; display:inline-flex; align-items:center; gap:8px; }
+    .btn.primary { background: var(--brand); color: #fff; box-shadow: 0 8px 20px #b91c1c44; }
+    .btn.primary:active { transform: translateY(1px); }
+    .btn.secondary { background: #fff; border: 2px solid var(--brand); color: var(--brand); font-weight: 700; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    section { padding: 36px 0; }
+    .section-title { margin:0 0 12px; font-size: 24px; color: var(--brand); letter-spacing: .2px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; box-shadow: 0 8px 24px #0f172a0a; }
+    .card h3 { margin: 4px 0 8px; color: var(--brand); }
+    .service-img { width:100%; height:auto; border-radius:12px; margin-bottom:10px; display:block; border: 1px solid #f1f5f9; }
+    footer { border-top: 1px solid #e2e8f0; background: #fff; }
+    small, a { color: #475569; }
+    a { text-underline-offset: 3px; }
+    .table { width:100%; border-collapse: collapse; }
+    .table th, .table td { border: 1px solid #e2e8f0; padding:10px 12px; text-align:left; }
+    .map { border:0; width:100%; height:360px; border-radius:14px; box-shadow: 0 8px 24px #0f172a0a; }
+  .carousel{position:relative;width:100%;height:380px}
+    .carousel .slides{display:flex;transition:transform .4s ease; height:100%}
+    .carousel .slide{min-width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    .carousel img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px}
+    .carousel .nav{position:absolute;top:50%;transform:translateY(-50%);background:var(--brand);color:#fff;border:none;border-radius:10px;padding:8px 12px;font-weight:800;cursor:pointer;opacity:.9}
+    .carousel .nav:hover{opacity:1}
+    .carousel .prev{left:10px}
+    .carousel .next{right:10px}
+  .accordion details{border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;background:#fff}
+    .accordion details+details{margin-top:10px}
+    .accordion summary{cursor:pointer;font-weight:800;color:var(--brand)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .chip{border:1px solid #e2e8f0;border-radius:999px;padding:6px 10px;font-size:14px;color:#334155}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <span class="badge">Sitio oficial</span>
+      <div class="brand-row">
+        <img class="logo" src="logo-oficial.webp" alt="Logotipo Estructuras de Acero" />
+        <h1 class="name">Estructuras de Acero</h1>
+      </div>
+      <p class="lead">Construcción, remodelación y adecuaciones metálicas en CDMX. <strong>Con más de 20 años de experiencia en la Construcción</strong>.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://wa.me/525528659302?text=Hola%20quiero%20informes%20sobre%20estructuras%20de%20acero" target="_blank" rel="noopener">💬 WhatsApp 1</a>
+        <a class="btn primary" href="https://wa.me/525525639482?text=Hola%20quiero%20informes%20sobre%20estructuras%20de%20acero" target="_blank" rel="noopener">💬 WhatsApp 2</a>
+        <a class="btn secondary" href="tel:+525528659302">📞 Llamar</a>
+        <a class="btn primary" href="#otros-servicios">Otros servicios →</a>
+        <a class="btn primary" href="#conocenos">Conoce más de nosotros</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="servicios">
+      <h2 class="section-title">Servicios</h2>
+      <div class="grid" style="margin-top:12px">
+        <article class="card">
+          <img class="service-img" src="#" alt="Foto de construcción" onerror="this.style.display='none'" />
+          <h3>Construcción</h3>
+          <p>Realizamos obras estructurales y metálicas seguras y duraderas, adaptadas a las necesidades de tu proyecto.</p>
+        </article>
+        <article class="card">
+          <img class="service-img" src="#" alt="Foto de remodelación" onerror="this.style.display='none'" />
+          <h3>Remodelación</h3>
+          <p>Transformamos espacios con trabajos en acero, diseño funcional y acabados de alta calidad.</p>
+        </article>
+        <article class="card">
+          <img class="service-img" src="#" alt="Foto de adecuaciones" onerror="this.style.display='none'" />
+          <h3>Adecuaciones</h3>
+          <p>Adaptamos y reforzamos estructuras existentes, mejorando su resistencia y estética.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ubicacion">
+      <h2 class="section-title">Ubicación</h2>
+      <p>CDMX — Atención en toda el área metropolitana y municipios cercanos.</p>
+      <iframe class="map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Estructuras%20de%20Acero%20CDMX&output=embed"></iframe>
+    </section>
+
+    <section id="horarios">
+      <h2 class="section-title">Horarios</h2>
+      <div class="card">
+        <table class="table">
+          <tr><th>Día</th><th>Horario</th></tr>
+          <tr><td>Lunes a Sábado</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr><td>Domingo</td><td>Cerrado</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 class="section-title">Contacto</h2>
+      <div class="card">
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/525528659302" target="_blank">55 2865 9302</a> / <a href="https://wa.me/525525639482" target="_blank">55 2563 9482</a></p>
+        <p><strong>Teléfono:</strong> <a href="tel:+525528659302">55 2865 9302</a></p>
+        <p><strong>Email:</strong> <a href="mailto:contacto@estructurasdeacero.com">eachrisea@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="conocenos">
+      <h2 class="section-title">Conoce más de nosotros</h2>
+      <div class="accordion">
+        <details>
+          <summary>Currículum de la empresa</summary>
+          <div class="card" style="margin-top:10px">
+            <p><strong>Experiencia:</strong> <strong>Con más de 20 años de experiencia en la Construcción</strong>, estructuras metálicas y proyectos a medida.</p>
+            <p><strong>Especialidades:</strong> construcción, remodelación, adecuaciones, corte láser y pintura electrostática.</p>
+            <p style="margin:8px 0 10px"><em>Vista previa del CV:</em></p>
+            <div style="border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
+              <iframe src="cv.pdf" title="Currículum - Estructuras de Acero" style="width:100%;height:560px;border:0" loading="lazy"></iframe>
+            </div>
+            <p style="margin-top:10px"><a class="btn secondary" href="cv.pdf" download>Descargar CV (PDF)</a></p>
+            <small>Para que funcione en tu hosting, sube el archivo como <code>cv.pdf</code> en la misma carpeta del <code>index.html</code>.</small>
+          </div>
+        </details>
+        <details>
+          <summary>Clientes y empresas</summary>
+          <div class="card" style="margin-top:10px">
+            <p><strong>CLIENTES DESTACADOS</strong></p>
+            <div class="chips">
+              <span class="chip">Arq Teodoro González de León</span>
+              <span class="chip">Arq Francisco Serrano</span>
+              <span class="chip">Arq Daniel Persson</span>
+              <span class="chip">Arq Imanol Legorreta</span>
+              <span class="chip">Arq Abraham Sirazi</span>
+              <span class="chip">Arq Emilio Gamuz</span>
+              <span class="chip">Arq Michell Rojkind</span>
+              <span class="chip">Arq Jacques Payen</span>
+            </div>
+            <p style="margin-top:14px"><strong>EMPRESAS</strong></p>
+            <div class="chips">
+              <span class="chip">PRODEMEX</span>
+              <span class="chip">CAABSA</span>
+              <span class="chip">POSTENSA</span>
+              <span class="chip">ADIPPSA</span>
+              <span class="chip">DIIN SA DE CV</span>
+              <span class="chip">ALPHA HARDIN</span>
+              <span class="chip">AREA ARQUITECTURA</span>
+              <span class="chip">PERSSON ARQUITECTURA</span>
+              <span class="chip">QUASAR</span>
+              <span class="chip">COPACHISA</span>
+              <span class="chip">GRUPO NECS</span>
+              <span class="chip">DRILLER CIMENTACIONES</span>
+              <span class="chip">PRETECSA</span>
+              <span class="chip">BOVIS</span>
+              <span class="chip">UIA</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+      <section id="otros-servicios">
+      <h2 class="section-title">Otros servicios</h2>
+      <div class="card" style="overflow:hidden">
+        <div class="carousel" id="carousel">
+          <div class="slides">
+            <div class="slide"><img src="otros-muebles.webp" alt="Muebles y herrería"/></div>
+            <div class="slide"><img src="otros-laser.webp" alt="Corte láser"/></div>
+            <div class="slide"><img src="otros-pintura.webp" alt="Pintura electrostática"/></div>
+          </div>
+          <button class="nav prev" aria-label="Anterior">‹</button>
+          <button class="nav next" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;">
+      <small>© <span id="y"></span> Estructuras de Acero CDMX</small>
+      <small>Hecho con HTML puro · <a href="#" id="toTop">Volver arriba</a></small>
+    </div>
+  </footer>
+
+  <script>
+    const d=document; d.querySelector('#y').textContent=new Date().getFullYear();
+    d.querySelector('#toTop').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+    // Carrusel simple
+    (function(){
+      const root = document.getElementById('carousel');
+      if(!root) return;
+      const slides = root.querySelector('.slides');
+      const items = root.querySelectorAll('.slide');
+      const prev = root.querySelector('.prev');
+      const next = root.querySelector('.next');
+      let i = 0; let timer;
+      const go = (n)=>{ i=(n+items.length)%items.length; slides.style.transform = `translateX(${-i*100}%)`; reset(); };
+      const reset = ()=>{ clearInterval(timer); timer=setInterval(()=>go(i+1), 4000); };
+      prev.addEventListener('click', ()=>go(i-1));
+      next.addEventListener('click', ()=>go(i+1));
+      root.addEventListener('mouseenter', ()=>clearInterval(timer));
+      root.addEventListener('mouseleave', reset);
+      // Swipe táctil
+      let x0=null; root.addEventListener('touchstart', e=>x0=e.touches[0].clientX, {passive:true});
+      root.addEventListener('touchend', e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ dx>0?go(i-1):go(i+1);} x0=null;});
+      reset();
+    })();
+  </script>
+</body>
+</html>
